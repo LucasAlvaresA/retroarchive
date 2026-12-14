@@ -70,7 +70,7 @@ export default function EraDetailsModal({
                                     style={
                                         {
                                             "--era-accent":
-                                                era.accent ?? "#ae98ff",
+                                                era.accent ?? "#D84A32",
                                         } as CSSProperties
                                     }
                                 >

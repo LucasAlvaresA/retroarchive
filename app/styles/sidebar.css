@@ -17,15 +17,15 @@
   padding: 27px 20px 20px;
   overflow-y: auto;
   overscroll-behavior: contain;
-  border-right: 1px solid rgba(226, 220, 255, .13);
+  border-right: 1px solid rgba(23, 23, 23, .14);
   background:
-    radial-gradient(ellipse at 22% 0%, rgba(174, 152, 255, .13), transparent 38%),
-    linear-gradient(180deg, #11101b 0%, #0a0a11 58%, #08080d 100%);
+    radial-gradient(ellipse at 22% 0%, rgba(216, 74, 50, .08), transparent 38%),
+    linear-gradient(180deg, #F4E8D0 0%, #E8D9BC 58%, #E8D9BC 100%);
   scrollbar-width: thin;
-  scrollbar-color: rgba(174, 152, 255, .25) transparent;
+  scrollbar-color: rgba(216, 74, 50, .3) transparent;
 }
 .site-sidebar::-webkit-scrollbar { width: 4px; }
-.site-sidebar::-webkit-scrollbar-thumb { background: rgba(174, 152, 255, .25); border-radius: 99px; }
+.site-sidebar::-webkit-scrollbar-thumb { background: rgba(216, 74, 50, .3); border-radius: 99px; }
 
 .sidebar-glow {
   position: absolute;
@@ -67,7 +67,7 @@
 .sidebar-brand-sub {
   font: 8px var(--mono);
   letter-spacing: .16em;
-  color: #77738c;
+  color: var(--quiet);
   white-space: nowrap;
 }
 
@@ -76,7 +76,7 @@
   align-items: center;
   gap: 10px;
   margin: 24px 3px 27px;
-  color: #625e73;
+  color: var(--quiet);
   font: 8px var(--mono);
   letter-spacing: .14em;
 }
@@ -94,7 +94,7 @@
 .sidebar-nav-label {
   font: 8px var(--mono);
   letter-spacing: .16em;
-  color: #5f5b70;
+  color: var(--quiet);
   padding: 0 4px 9px;
 }
 .sidebar-link {
@@ -105,8 +105,8 @@
   padding: 11px 11px 11px 12px;
   border: 1px solid transparent;
   border-radius: 9px;
-  color: #a8a4b8;
-  font: 11px var(--mono);
+  color: var(--muted);
+  font: 11px var(--body);
   letter-spacing: .045em;
   transition:
     color .2s ease,
@@ -116,8 +116,8 @@
 }
 .sidebar-link:hover {
   color: var(--ink);
-  border-color: rgba(226, 220, 255, .12);
-  background: rgba(174, 152, 255, .05);
+  border-color: rgba(23, 23, 23, .14);
+  background: rgba(216, 74, 50, .05);
   transform: translateX(2px);
 }
 .sidebar-link-icon {
@@ -126,28 +126,28 @@
   display: grid;
   place-items: center;
   flex: 0 0 auto;
-  border: 1px solid rgba(226, 220, 255, .11);
+  border: 1px solid rgba(23, 23, 23, .14);
   border-radius: 7px;
-  color: #b9a8f5;
-  background: rgba(255, 255, 255, .02);
+  color: var(--violet);
+  background: rgba(23, 23, 23, .02);
   transition: color .2s ease, border-color .2s ease, background .2s ease;
 }
 .sidebar-link-index {
   margin-left: auto;
   font-size: 8px;
   letter-spacing: .08em;
-  color: #5b586b;
+  color: var(--quiet);
 }
 .sidebar-link.is-active {
-  color: #f6f3ff;
-  border-color: rgba(216, 242, 122, .26);
-  background: linear-gradient(90deg, rgba(216, 242, 122, .11), rgba(174, 152, 255, .05));
+  color: var(--ink);
+  border-color: rgba(216, 74, 50, .28);
+  background: linear-gradient(90deg, rgba(216, 74, 50, .12), rgba(229, 184, 63, .07));
   box-shadow: inset 2px 0 0 var(--acid);
 }
 .sidebar-link.is-active .sidebar-link-icon {
   color: var(--acid);
-  border-color: rgba(216, 242, 122, .34);
-  background: rgba(216, 242, 122, .09);
+  border-color: rgba(216, 74, 50, .34);
+  background: rgba(216, 74, 50, .09);
 }
 .sidebar-link.is-active .sidebar-link-index { color: var(--acid); }
 
@@ -163,11 +163,11 @@
   position: relative;
   overflow: hidden;
   padding: 14px 14px 13px;
-  border: 1px solid rgba(174, 152, 255, .19);
+  border: 1px solid rgba(216, 74, 50, .2);
   border-radius: 11px;
   background:
-    radial-gradient(ellipse at 100% 0%, rgba(174, 152, 255, .16), transparent 52%),
-    rgba(255, 255, 255, .018);
+    radial-gradient(ellipse at 100% 0%, rgba(216, 74, 50, .12), transparent 52%),
+    rgba(23, 23, 23, .02);
 }
 .sidebar-stat-card::after {
   content: "";
@@ -176,7 +176,7 @@
   bottom: -22px;
   width: 70px;
   height: 70px;
-  border: 1px solid rgba(174, 152, 255, .16);
+  border: 1px solid rgba(216, 74, 50, .18);
   border-radius: 50%;
 }
 .sidebar-stat-head {
@@ -185,7 +185,7 @@
   gap: 8px;
   font: 7.5px var(--mono);
   letter-spacing: .12em;
-  color: #8b849f;
+  color: var(--quiet);
 }
 .sidebar-stat-number {
   font: 700 31px/1 var(--display);
@@ -199,7 +199,7 @@
   gap: 8px;
   font: 7.5px var(--mono);
   letter-spacing: .08em;
-  color: #77738a;
+  color: var(--quiet);
 }
 
 .lang-block {
@@ -211,7 +211,7 @@
   align-items: center;
   gap: 8px;
   margin-bottom: 9px;
-  color: #837e95;
+  color: var(--quiet);
   font: 8px var(--mono);
   letter-spacing: .14em;
 }
@@ -221,9 +221,9 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   padding: 3px;
-  border: 1px solid rgba(226, 220, 255, .15);
+  border: 1px solid rgba(23, 23, 23, .18);
   border-radius: 999px;
-  background: rgba(255, 255, 255, .025);
+  background: rgba(23, 23, 23, .03);
 }
 .lang-thumb {
   position: absolute;
@@ -233,7 +233,7 @@
   width: calc(50% - 3px);
   border-radius: 999px;
   background: var(--acid);
-  box-shadow: 0 2px 12px rgba(216, 242, 122, .2);
+  box-shadow: 0 2px 12px rgba(216, 74, 50, .2);
   transition: transform .28s cubic-bezier(.2, .75, .25, 1);
 }
 .lang-switch.is-pt .lang-thumb { transform: translateX(100%); }
@@ -243,21 +243,21 @@
   padding: 8px 0;
   border: 0;
   background: none;
-  color: #8d889f;
+  color: var(--muted);
   font: 9px var(--mono);
   letter-spacing: .08em;
   cursor: pointer;
   transition: color .22s ease;
 }
 .lang-switch button:hover { color: var(--ink); }
-.lang-switch button.is-active { color: #15151a; }
-.lang-switch button.is-active:hover { color: #15151a; }
+.lang-switch button.is-active { color: var(--bg); }
+.lang-switch button.is-active:hover { color: var(--bg); }
 .lang-current {
   display: block;
   margin-top: 8px;
   font: 8px var(--mono);
   letter-spacing: .05em;
-  color: #615d72;
+  color: var(--quiet);
   text-align: center;
 }
 
@@ -268,11 +268,11 @@
   gap: 8px;
   padding-top: 15px;
   border-top: 1px solid var(--line);
-  color: #565267;
+  color: var(--quiet);
   font: 7px var(--mono);
   letter-spacing: .12em;
 }
-.sidebar-foot svg { flex: 0 0 auto; color: #77738a; }
+.sidebar-foot svg { flex: 0 0 auto; color: var(--quiet); }
 .mobile-topbar {
   display: none;
   position: sticky;
@@ -283,8 +283,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  border-bottom: 1px solid rgba(226, 220, 255, .11);
-  background: rgba(9, 9, 16, .88);
+  border-bottom: 1px solid rgba(23, 23, 23, .12);
+  background: rgba(244, 232, 208, .92);
   backdrop-filter: blur(20px);
 }
 .sidebar-toggle {
@@ -292,9 +292,9 @@
   place-items: center;
   width: 38px;
   height: 38px;
-  border: 1px solid rgba(226, 220, 255, .16);
+  border: 1px solid rgba(23, 23, 23, .18);
   border-radius: 9px;
-  background: rgba(255, 255, 255, .03);
+  background: rgba(23, 23, 23, .03);
   color: var(--ink);
   cursor: pointer;
 }
@@ -304,7 +304,7 @@
   z-index: 55;
   border: 0;
   padding: 0;
-  background: rgba(3, 3, 8, .72);
+  background: rgba(23, 23, 23, .55);
   backdrop-filter: blur(5px);
   cursor: pointer;
   animation: overlay-in .22s ease both;
@@ -336,14 +336,14 @@
   align-items: center;
   gap: 10px;
   padding: 10px 12px;
-  border: 1px solid rgba(226, 220, 255, .13);
+  border: 1px solid rgba(23, 23, 23, .16);
   border-radius: 9px;
-  background: rgba(255, 255, 255, .02);
+  background: rgba(23, 23, 23, .02);
   transition: border-color .2s ease, background .2s ease, transform .2s ease;
 }
 .sidebar-github:hover {
-  border-color: rgba(216, 242, 122, .3);
-  background: rgba(216, 242, 122, .05);
+  border-color: rgba(216, 74, 50, .34);
+  background: rgba(216, 74, 50, .06);
   transform: translateY(-1px);
 }
 .sidebar-github-icon {
@@ -352,14 +352,14 @@
   flex: 0 0 auto;
   display: grid;
   place-items: center;
-  border: 1px solid rgba(226, 220, 255, .12);
+  border: 1px solid rgba(23, 23, 23, .14);
   border-radius: 7px;
-  color: #b9a8f5;
-  background: rgba(255, 255, 255, .02);
+  color: var(--violet);
+  background: rgba(23, 23, 23, .02);
 }
 .sidebar-github:hover .sidebar-github-icon {
   color: var(--acid);
-  border-color: rgba(216, 242, 122, .3);
+  border-color: rgba(216, 74, 50, .34);
 }
 .sidebar-github-copy {
   display: flex;
@@ -368,12 +368,12 @@
   min-width: 0;
 }
 .sidebar-github-copy small {
-  color: #77738c;
+  color: var(--quiet);
   font: 7px var(--mono);
   letter-spacing: .14em;
 }
 .sidebar-github-copy strong {
-  color: #ded9e9;
+  color: var(--ink);
   font: 500 10.5px var(--mono);
   letter-spacing: .02em;
   white-space: nowrap;
@@ -383,7 +383,7 @@
 .sidebar-github > svg {
   flex: 0 0 auto;
   margin-left: auto;
-  color: #77738a;
+  color: var(--quiet);
   transition: color .2s ease;
 }
 .sidebar-github:hover > svg { color: var(--acid); }

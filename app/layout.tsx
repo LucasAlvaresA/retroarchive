@@ -1,27 +1,27 @@
 import type { Metadata } from "next";
-import { DM_Mono, DM_Sans, Space_Grotesk } from "next/font/google";
+import { Archivo_Black, Roboto, Space_Mono } from "next/font/google";
 import "./globals.css";
 import { LanguageProvider } from "@/lib/i18n";
 
-const dmMono = DM_Mono({
+const archivoBlack = Archivo_Black({
     subsets: ["latin", "latin-ext"],
-    weight: ["400", "500"],
+    weight: ["400"],
     display: "swap",
-    variable: "--font-dm-mono",
+    variable: "--font-archivo-black",
 });
 
-const dmSans = DM_Sans({
+const roboto = Roboto({
     subsets: ["latin", "latin-ext"],
-    weight: ["400", "500", "600", "700"],
+    weight: ["400", "500", "700"],
     display: "swap",
-    variable: "--font-dm-sans",
+    variable: "--font-roboto",
 });
 
-const spaceGrotesk = Space_Grotesk({
+const spaceMono = Space_Mono({
     subsets: ["latin", "latin-ext"],
-    weight: ["400", "500", "600", "700"],
+    weight: ["400", "700"],
     display: "swap",
-    variable: "--font-space-grotesk",
+    variable: "--font-space-mono",
 });
 
 export const metadata: Metadata = {
@@ -36,7 +36,7 @@ export default function RootLayout({
     return (
         <html
             lang="en"
-            className={`${dmMono.variable} ${dmSans.variable} ${spaceGrotesk.variable}`}
+            className={`${archivoBlack.variable} ${roboto.variable} ${spaceMono.variable}`}
         >
             <body>
                 <LanguageProvider>{children}</LanguageProvider>

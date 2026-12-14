@@ -1,19 +1,19 @@
 /* Gaming timeline and eras */
-.timeline-section { padding-top: clamp(82px,8vw,116px); padding-bottom: clamp(90px,9vw,128px); background: linear-gradient(180deg,#100f19 0%,#0e0d16 100%); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.timeline-section { padding-top: clamp(82px,8vw,116px); padding-bottom: clamp(90px,9vw,128px); background: linear-gradient(180deg,#E8D9BC 0%,#F4E8D0 100%); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .timeline-heading { padding-top: 48px; padding-bottom: 48px; }
 .era-list { border-top: 1px solid var(--line); }
 .era-row { display: grid; grid-template-columns: 48px minmax(190px,250px) minmax(0,1fr) 38px; align-items: center; gap: clamp(18px,2.4vw,34px); padding: 22px 0; border-bottom: 1px solid var(--line); transition: background .25s; }
-.era-row:hover { background: rgba(174,152,255,.035); }
-.era-number { color: #6f6c81; font-size: 10px; }
-.era-image { aspect-ratio: 1.78; height: auto; position: relative; overflow: hidden; border-radius: 2px; background: #1a1727; }
+.era-row:hover { background: rgba(216,74,50,.045); }
+.era-number { color: var(--quiet); font-size: 10px; }
+.era-image { aspect-ratio: 1.78; height: auto; position: relative; overflow: hidden; border-radius: 2px; background: #171717; }
 .era-image img { width: 100%; height: 100%; display: block; object-fit: cover; filter: saturate(.62) brightness(.74); transition: transform .6s,filter .4s; }
 .era-row:hover .era-image img { transform: scale(1.055); filter: saturate(.92) brightness(.88); }
 .era-image>span { position: absolute; bottom: 9px; left: 10px; color: #fff; font-size: 8px; text-shadow: 0 1px 8px #000; }
-.era-years { color: var(--acid); font-size: 9px; }
+.era-years { color: var(--green); font-size: 9px; }
 .era-copy h3 { font: 600 clamp(18px,2vw,23px)/1.1 var(--display); letter-spacing: -.045em; margin: 7px 0 8px; }
-.era-copy p { color: #9693a6; font-size: 12px; line-height: 1.7; margin: 0; max-width: 570px; }
-.era-arrow { width: 34px; height: 34px; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; color: #a39bb9; transition: .2s; }
-.era-row:hover .era-arrow { background: var(--acid); color: #17171c; border-color: var(--acid); }
+.era-copy p { color: var(--muted); font-size: 12px; line-height: 1.7; margin: 0; max-width: 570px; }
+.era-arrow { width: 34px; height: 34px; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; color: var(--muted); transition: .2s; }
+.era-row:hover .era-arrow { background: var(--acid); color: var(--bg); border-color: var(--acid); }
 @media (max-width: 760px) {
   .timeline-section { padding-top: 70px; padding-bottom: 82px; }
   .era-row { grid-template-columns: 22px 112px minmax(0,1fr) 24px; gap: 11px; padding: 15px 0; }
@@ -33,12 +33,12 @@
   .era-arrow { width: 21px; height: 21px; }
 }
 
-.timeline-section { position: relative; overflow: hidden; background: radial-gradient(ellipse at 5% 45%,rgba(174,152,255,.045),transparent 35%),linear-gradient(180deg,#11101a,#0d0c14); }
+.timeline-section { position: relative; overflow: hidden; background: radial-gradient(ellipse at 5% 45%,rgba(216,74,50,.05),transparent 35%),linear-gradient(180deg,#E8D9BC,#F4E8D0); }
 .era-row { position: relative; grid-template-columns: 44px minmax(210px, 28%) minmax(0,1fr) 38px; gap: clamp(22px,3vw,42px); padding: 25px 8px; }
 .era-image { aspect-ratio: 1.72; }
 .era-copy h3 { font-size: clamp(19px,2.05vw,25px); }
 .era-copy p { font-size: 13px; line-height: 1.75; }
-.era-arrow { background: rgba(255,255,255,.02); }
+.era-arrow { background: rgba(23,23,23,.02); }
 
 @media (max-width: 1100px) {
   .era-row { grid-template-columns: 38px minmax(185px,27%) minmax(0,1fr) 34px; }
@@ -66,8 +66,8 @@
 .era-image-graphic {
   display: block;
   background:
-    radial-gradient(circle at 78% 24%, color-mix(in srgb, var(--era-accent, #ae98ff) 34%, transparent), transparent 48%),
-    linear-gradient(145deg, #1a1729 0%, #100f1b 58%, #0a0b12 100%);
+    radial-gradient(circle at 78% 24%, color-mix(in srgb, var(--era-accent, #D84A32) 34%, transparent), transparent 48%),
+    linear-gradient(145deg, rgba(23,23,23,.94) 0%, rgba(23,23,23,.9) 58%, rgba(23,23,23,.84) 100%);
 }
 .era-image-graphic .era-graphic-grid {
   position: absolute;
@@ -85,19 +85,19 @@
   left: 12px;
   font: 500 clamp(17px, 1.7vw, 23px)/1 var(--display);
   letter-spacing: -.05em;
-  color: #f4f1fb;
+  color: #F4E8D0;
 }
 .era-image-graphic .era-graphic-mark {
   position: absolute;
   right: 12px;
   bottom: 9px;
-  color: var(--era-accent, var(--acid));
+  color: var(--era-accent, var(--gold));
   font-size: 34px;
   line-height: 1;
   opacity: .9;
 }
 .era-image-graphic > span {
-  color: color-mix(in srgb, var(--era-accent, #ae98ff) 55%, #ffffff);
+  color: color-mix(in srgb, var(--era-accent, #D84A32) 45%, #F4E8D0);
   text-shadow: 0 1px 10px #000;
 }
 .era-image-graphic::after {
@@ -105,7 +105,7 @@
   position: absolute;
   inset: auto 26% 0 -20%;
   height: 60%;
-  border: 1px solid color-mix(in srgb, var(--era-accent, #ae98ff) 26%, transparent);
+  border: 1px solid color-mix(in srgb, var(--era-accent, #D84A32) 26%, transparent);
   border-radius: 50%;
   opacity: .45;
   pointer-events: none;
